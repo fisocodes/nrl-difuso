@@ -1,0 +1,19 @@
+{
+  "name": "nrl-difuso",
+  "version": "1.0.0",
+  "description": "Sistema de inferencia difusa tipo Mamdani para clasificar el rendimiento de los equipos de la NRL a partir de la tabla de posiciones",
+  "type": "module",
+  "main": "src/sistema.js",
+  "bin": {
+    "nrl-difuso": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js data/tabla_2026_final.csv --detalle",
+    "test": "node --test",
+    "figuras": "node src/figuras.js"
+  },
+  "engines": {
+    "node": ">=18.3"
+  },
+  "author": "Oscar Figueroa Soto"
+}

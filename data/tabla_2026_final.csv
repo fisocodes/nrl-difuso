@@ -1,0 +1,20 @@
+# Tabla de posiciones de la NRL 2026 al cierre de la temporada regular (24 partidos jugados por equipo).
+# Fuente: tabla de NRL.com proporcionada por el autor.
+posicion,equipo,jugados,ganados,empatados,perdidos,byes,favor,contra
+1,Panthers,24,18,0,6,3,683,347
+2,Warriors,24,18,0,6,3,728,418
+3,Dolphins,24,17,0,7,3,662,506
+4,Roosters,24,16,0,8,3,619,501
+5,Sharks,24,14,0,10,3,672,523
+6,Rabbitohs,24,14,0,10,3,694,581
+7,Knights,24,14,0,10,3,633,591
+8,Cowboys,24,13,0,11,3,568,652
+9,Sea Eagles,24,11,0,13,3,623,524
+10,Storm,24,11,0,13,3,594,576
+11,Raiders,24,11,0,13,3,581,626
+12,Bulldogs,24,11,0,13,3,476,536
+13,Eels,24,9,0,15,3,497,678
+14,Broncos,24,8,0,16,3,471,677
+15,Wests Tigers,24,8,0,16,3,445,699
+16,Titans,24,6,0,18,3,477,663
+17,Dragons,24,5,0,19,3,392,717
